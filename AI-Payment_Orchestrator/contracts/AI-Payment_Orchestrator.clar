@@ -301,7 +301,6 @@
     (ok true)
   )
 )
-
 ;; Withdraw user balance
 (define-public (withdraw-funds (amount uint))
   (let (
