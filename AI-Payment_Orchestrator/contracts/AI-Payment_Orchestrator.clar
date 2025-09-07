@@ -230,7 +230,6 @@
     (ok payment-id)
   )
 )
-
 ;; Complete payment (called by service provider after service delivery)
 (define-public (complete-payment (payment-id uint))
   (let (
