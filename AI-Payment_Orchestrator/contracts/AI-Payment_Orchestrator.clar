@@ -272,7 +272,6 @@
     (ok true)
   )
 )
-
 ;; Refund payment (only by contract owner in case of disputes)
 (define-public (refund-payment (payment-id uint))
   (let (
