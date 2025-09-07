@@ -176,7 +176,6 @@
     (ok service-id)
   )
 )
-
 ;; Deposit funds to user balance
 (define-public (deposit-funds (amount uint))
   (begin
