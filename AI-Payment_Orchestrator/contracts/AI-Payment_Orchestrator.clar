@@ -138,7 +138,6 @@
     (ok true)
   )
 )
-
 ;; Create AI service
 (define-public (create-service 
   (name (string-ascii 64))
