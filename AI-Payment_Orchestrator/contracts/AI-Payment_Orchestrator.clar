@@ -332,7 +332,6 @@
     (ok (not (get is-active service-data)))
   )
 )
-
 ;; Update service pricing (only by provider)
 (define-public (update-service-price (service-id uint) (new-price uint))
   (let (
