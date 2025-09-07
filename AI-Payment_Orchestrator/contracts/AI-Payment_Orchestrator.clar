@@ -188,7 +188,6 @@
     (ok amount)
   )
 )
-
 ;; Create payment for AI service
 (define-public (create-payment (service-id uint) (units uint))
   (let (
