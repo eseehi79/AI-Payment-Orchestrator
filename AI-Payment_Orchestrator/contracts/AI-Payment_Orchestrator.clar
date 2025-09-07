@@ -362,7 +362,6 @@
 )
 
 ;; Admin functions (only contract owner)
-
 ;; Set platform fee percentage
 (define-public (set-platform-fee (new-fee uint))
   (begin
