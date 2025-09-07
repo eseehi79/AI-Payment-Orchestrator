@@ -371,7 +371,6 @@
     (ok new-fee)
   )
 )
-
 ;; Verify service provider
 (define-public (verify-provider (provider principal))
   (let (
