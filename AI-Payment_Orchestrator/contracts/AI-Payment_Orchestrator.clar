@@ -385,7 +385,6 @@
     (ok true)
   )
 )
-
 ;; Update provider reputation (only contract owner)
 (define-public (update-provider-reputation (provider principal) (new-score uint))
   (let (
